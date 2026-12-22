@@ -1,0 +1,6 @@
+[theme]
+base = "dark"
+backgroundColor = "#171614"
+
+[theme.sidebar]
+backgroundColor = "#171614" 
