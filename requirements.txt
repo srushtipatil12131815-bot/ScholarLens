@@ -1,0 +1,7 @@
+streamlit
+google-genai
+pymupdf
+python-dotenv
+truststore
+gTTS
+python-pptx
